@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">位置修改助手</string>
+    <string name="title_main">位置修改助手</string>
+    <string name="title_settings">设置</string>
+    <string name="title_history">历史记录</string>
+    <string name="title_favorites">收藏位置</string>
+    <string name="title_permission_guide">权限引导</string>
+    
+    <!-- 按钮文本 -->
+    <string name="btn_confirm_modify">确认修改</string>
+    <string name="btn_restore">一键恢复</string>
+    <string name="btn_reselect">重新选择</string>
+    <string name="btn_open_developer">打开开发者选项</string>
+    <string name="btn_later">稍后设置</string>
+    <string name="btn_reset_default">恢复默认设置</string>
+    
+    <!-- 提示文本 -->
+    <string name="status_real_location">当前状态: 真实位置</string>
+    <string name="status_mocking">模拟中</string>
+    <string name="status_restored">已恢复真实位置</string>
+    <string name="msg_location_modified">位置修改成功！</string>
+    <string name="msg_location_restored">位置已恢复！</string>
+    <string name="msg_permission_needed">需要开启模拟位置权限</string>
+    
+    <!-- 选项文本 -->
+    <string name="option_15_minutes">15分钟</string>
+    <string name="option_30_minutes">30分钟</string>
+    <string name="option_1_hour">1小时</string>
+    <string name="option_2_hours">2小时</string>
+    <string name="option_permanent">永久</string>
+    <string name="option_custom_duration">自定义时长</string>
+    
+    <!-- 设置项 -->
+    <string name="setting_default_duration">默认时长</string>
+    <string name="setting_theme_mode">主题模式</string>
+    <string name="setting_enable_random_offset">启用随机偏移</string>
+    <string name="setting_offset_range">偏移范围</string>
+    <string name="setting_mock_accuracy">模拟精度</string>
+    <string name="setting_history_limit">历史记录保留</string>
+    <string name="setting_clear_history">清除历史记录</string>
+    <string name="setting_version">版本</string>
+    <string name="setting_terms">使用协议</string>
+    <string name="setting_privacy">隐私政策</string>
+    
+    <!-- 其他 -->
+    <string name="label_address">地址:</string>
+    <string name="label_latitude">纬度:</string>
+    <string name="label_longitude">经度:</string>
+    <string name="label_select_region">选择行政区</string>
+    <string name="label_select_location">选择位置点</string>
+    <string name="label_location_info">位置信息</string>
+    <string name="label_duration_setting">时效设置</string>
+    <string name="label_current_location">当前位置</string>
+    <string name="label_location_map">位置地图</string>
+    <string name="label_remaining_time">剩余时间</string>
+    <string name="label_auto_restore">分钟后自动恢复</string>
+    <string name="label_mocking_location">正在模拟位置</string>
+</resources>

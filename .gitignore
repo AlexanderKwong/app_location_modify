@@ -1,0 +1,47 @@
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+*.o
+*.so
+*.jar
+*.aar
+*.zip
+*.tar.gz
+*.rar
+
+# Gradle
+.gradle/
+build/
+!project/app/src/main/assets/**
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local configuration
+local.properties
+*.keystore
+*.jks
+
+# Generated files
+*.gen
+*.stamp
+*.bak
+*.swp
+*.swo
+*~
